@@ -20,6 +20,7 @@ tasks.test {
     useJUnitPlatform()
 }
 
+// Another comment to simply trigger a build
 /**
  * Runs the suite with 3 types of tests:
  * - Succeeding;
