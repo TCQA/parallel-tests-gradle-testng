@@ -11,6 +11,7 @@ repositories {
     mavenCentral()
 }
 
+// This is a comment to simply trigger the PR build feature
 dependencies {
     testImplementation("org.testng:testng:7.9.0")
 }
