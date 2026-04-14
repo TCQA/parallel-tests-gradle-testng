@@ -11,6 +11,7 @@ repositories {
     mavenCentral()
 }
 
+// This is a comment to simply trigger the PR build feature
 dependencies {
     testImplementation("org.testng:testng:7.9.0")
 }
@@ -19,6 +20,7 @@ tasks.test {
     useJUnitPlatform()
 }
 
+// Another comment to simply trigger a build
 /**
  * Runs the suite with 3 types of tests:
  * - Succeeding;
